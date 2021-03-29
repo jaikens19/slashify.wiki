@@ -9,7 +9,7 @@
 | `password` | varchar | not null |
 | `createdAt` | date | not null |
 | `updatedAt` | date | not null |
-
+################
 ## `Playlists`
 | column name | data type | details |
 | :- | :- | :- |
