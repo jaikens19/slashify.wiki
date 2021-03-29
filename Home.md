@@ -5,7 +5,7 @@ Welcome to the *Slashify* wiki!
 ## [API Routes]()
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
-## [Database Schema]()
+## [Database Schema](https://github.com/jaikens19/slashify/wiki/Database-Schema)
 Schema of the PostgresQL database
 
 ## [Frontend Routes]()
