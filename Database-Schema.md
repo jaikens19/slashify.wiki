@@ -13,27 +13,27 @@
 ## `Playlists`
 | column name | data type | details |
 | :- | :- | :- |
-| id | integer | not null, primary key |
-| name | varchar(25) | not null |
-| songs | varchar | 
-| userId | integer | not null, foreign key references `Users` (many-to-one relationship) |
-| createdAt | date | not null |
-| updatedAt | date | not null |
+| `id` | integer | not null, primary key |
+| `name` | varchar(25) | not null |
+| `songs` | varchar | 
+| `userId` | integer | not null, foreign key references `Users` (many-to-one relationship) |
+| `createdAt` | date | not null |
+| `updatedAt` | date | not null |
 
 ## `Likes`
 | column name | data type | details |
 | :- | :- | :- |
-| id | integer | not null, primary key |
-| songsUrl | 
-| userId | integer | not null, foreign key references `Users` (one-to-many relationship) |
-| createdAt | date | not null |
-| updatedAt | date | not null |
+| `id` | integer | not null, primary key |
+| `songsUrl` | 
+| `userId` | integer | not null, foreign key references `Users` (one-to-many relationship) |
+| `createdAt` | date | not null |
+| `updatedAt` | date | not null |
 
 ## `Follows`
 | column name | data type | details |
 | :- | :- | :- |
-| id | integer | not null, primary key |
-| name | varchar(25) | not null |
-| userId | integer | not null, foreign key references `Users` (many-to-one relationship) |
-| createdAt | date | not null |
-| updatedAt | date | not null |
+| `id` | integer | not null, primary key |
+| `name` | varchar(25) | not null |
+| `userId` | integer | not null, foreign key references `Users` (many-to-one relationship) |
+| `createdAt` | date | not null |
+| `updatedAt` | date | not null |
