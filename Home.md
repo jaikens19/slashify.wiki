@@ -11,7 +11,7 @@ Schema of the PostgresQL database
 ## [Frontend Routes]()
 Routes that return an HTML page that the user can interact with
 
-## [MVP Feature List]()
+## [MVP Feature List](https://github.com/jaikens19/slashify/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product (MVP)
 
 ## [User Stories]()
