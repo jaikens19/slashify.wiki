@@ -25,6 +25,10 @@
 | `createdAt` | date | not null |
 | `updatedAt` | date | not null |
 
+#### Relationships
+- Playlists belongsTo Users associations
+
+
 ## `Likes`
 | column name | data type | details |
 | :- | :- | :- |
@@ -34,6 +38,9 @@
 | `createdAt` | date | not null |
 | `updatedAt` | date | not null |
 
+#### Relationships
+- Likes belongsTo Users associations
+
 ## `Follows`
 | column name | data type | details |
 | :- | :- | :- |
@@ -42,3 +49,6 @@
 | `userId` | integer | not null, foreign key references `Users` (many-to-one relationship) |
 | `createdAt` | date | not null |
 | `updatedAt` | date | not null |
+
+#### Relationships
+- Follows belongsTo Users associations
