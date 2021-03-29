@@ -1,4 +1,4 @@
-[Database Schema] (https://drawsql.app/n-a-41/diagrams/slashify#)
+[Database Schema](https://drawsql.app/n-a-41/diagrams/slashify#)
 
 ## `Users`
 | column name | data type | details |
