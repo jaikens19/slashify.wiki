@@ -1,1 +1,39 @@
-DB SCHEMA HERE
+[Database Schema] (https://drawsql.app/n-a-41/diagrams/slashify#)
+
+## `Users`
+| column name | data type | details |
+| :- | :- | :- |
+| id | integer | not null, primary key |
+| username | varchar | not null |
+| email | varchar | not null, unique |
+| password | varchar | not null |
+| createdAt | date | not null |
+| updatedAt | date | not null |
+
+## `Playlists`
+| column name | data type | details |
+| :- | :- | :- |
+| id | integer | not null, primary key |
+| name | varchar(25) | not null |
+| songs | varchar | 
+| userId | integer | not null, foreign key references `Users` (many-to-one relationship) |
+| createdAt | date | not null |
+| updatedAt | date | not null |
+
+## `Likes`
+| column name | data type | details |
+| :- | :- | :- |
+| id | integer | not null, primary key |
+| songsUrl | 
+| userId | integer | not null, foreign key references `Users` (one-to-many relationship) |
+| createdAt | date | not null |
+| updatedAt | date | not null |
+
+## `Follows`
+| column name | data type | details |
+| :- | :- | :- |
+| id | integer | not null, primary key |
+| name | varchar(25) | not null |
+| userId | integer | not null, foreign key references `Users` (many-to-one relationship) |
+| createdAt | date | not null |
+| updatedAt | date | not null |
