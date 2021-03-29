@@ -8,7 +8,7 @@ API routes that return JSON and that will be used by the frontend routes for acc
 ## [Database Schema](https://github.com/jaikens19/slashify/wiki/Database-Schema)
 Schema of the PostgresQL database
 
-## [Frontend Routes]()
+## [Frontend Routes](https://github.com/jaikens19/slashify/wiki/Frontend-Routes)
 Routes that return an HTML page that the user can interact with
 
 ## [MVP Feature List](https://github.com/jaikens19/slashify/wiki/MVP-Feature-List)
