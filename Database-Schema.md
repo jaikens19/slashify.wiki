@@ -33,7 +33,7 @@
 | column name | data type | details |
 | :- | :- | :- |
 | `id` | integer | not null, primary key |
-| `songsUrl` | 
+| `songsUrl` | varchar |
 | `userId` | integer | not null, foreign key references `Users` (one-to-many relationship) |
 | `createdAt` | date | not null |
 | `updatedAt` | date | not null |
