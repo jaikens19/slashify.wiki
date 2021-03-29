@@ -10,7 +10,7 @@
 | `createdAt` | date | not null |
 | `updatedAt` | date | not null |
 
-# Relationships
+### Relationships
 - User hasMany Playlists associations
 - User hasMany Likes associations
 - User hasMany Uploads associations
