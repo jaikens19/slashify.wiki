@@ -10,7 +10,10 @@
 | `createdAt` | date | not null |
 | `updatedAt` | date | not null |
 
-######################################################
+# Relationships
+- User hasMany Playlists associations
+- User hasMany Likes associations
+- User hasMany Uploads associations
 
 ## `Playlists`
 | column name | data type | details |
