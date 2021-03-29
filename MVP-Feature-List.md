@@ -3,7 +3,7 @@ Minimum Viable Product Feature List
 ## 1. New account creation, login, and guest/demo login
 - Users can sign up, sign in, log out
 - Users can use a demo login to try the site
-- Users can't use certain features without logging in (creating chirps & likes)
+- Users can't use certain features without logging in (Listen to music, create playlists)
 
 ## 2. Production README
 - Brief explanation of what the app is and does
