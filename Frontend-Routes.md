@@ -1,5 +1,3 @@
-Frontend Routes HERE
-
 ## `/`
  Splash page, shows the front page of app
 ## `/login`
